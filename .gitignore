@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+models/*.pt
+data/sample_videos/*
+!data/sample_videos/.gitkeep
+outputs/reports/*
+!outputs/reports/.gitkeep
+.DS_Store
